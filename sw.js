@@ -4,7 +4,7 @@
  * - 네트워크가 없을 때만 캐시된 셸을 보여 줍니다.
  * 가격 데이터가 들어 있는 index.html 을 고칠 때는 캐시 버전(CACHE)을 올려 주세요.
  */
-const CACHE = 'china-flights-v2';
+const CACHE = 'china-flights-v3';
 const SHELL = [
   './',
   './index.html',
