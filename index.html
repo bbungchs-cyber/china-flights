@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>중국 항공권 최저가 · 2027년 1월 인천 출발</title>
+<meta name="description" content="2027년 1월 인천 출발 중국 항공권 최저가 TOP 5. 1인·2인 가격, 위탁수하물 포함 여부, 네이버·트립닷컴·구글 교차 확인 가격을 한눈에.">
+<meta name="theme-color" content="#14181F">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="중국항공권">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="중국 항공권 최저가">
+<meta property="og:title" content="중국 항공권 최저가 · 2027년 1월 인천 출발 TOP 5">
+<meta property="og:description" content="연태 191,300원(위탁 23kg)부터 — 1인·2인 가격, 수하물 포함 여부, 검색처 교차 비교까지 한 화면에.">
+<meta property="og:image" content="./og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="중국 항공권 최저가 · 2027년 1월 인천 출발 TOP 5">
+<meta name="twitter:description" content="연태 191,300원(위탁 23kg)부터 — 1인·2인 가격, 수하물 포함 여부, 검색처 교차 비교까지 한 화면에.">
+<meta name="twitter:image" content="./og-image.png">
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F3F4F6;
+    --text: #111214;
+    --quiet: #6B7078;
+    --faint: #9AA0A8;
+    --key: #000000;
+    --on-key: #FFFFFF;
+    --ok: #12805C;
+    --blue: #1D4ED8;
+    --warn: #B45309;
+    --radius-card: 20px;
+    --radius-part: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1B1D22;
+      --fill: rgb(255 255 255 / .07);
+      --text: #F4F5F7;
+      --quiet: #B6BAC4;
+      --faint: #7E8490;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --ok: #4ADE80;
+      --blue: #60A5FA;
+      --warn: #FBBF24;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hero {
+    position: relative;
+    background:
+      radial-gradient(120% 110% at 100% 0%, rgba(56, 189, 248, .30), transparent 55%),
+      radial-gradient(90% 90% at 0% 100%, rgba(37, 99, 235, .36), transparent 62%),
+      linear-gradient(135deg, #0D1424 0%, #14233F 52%, #1C3566 100%);
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06);
+    color: #FFFFFF;
+    border-radius: var(--radius-card);
+    padding: 20px 18px;
+    overflow: hidden;
+  }
+  .hero-plane {
+    flex-shrink: 0;
+    opacity: .95;
+    filter: drop-shadow(0 4px 10px rgb(0 0 0 / .28));
+  }
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .hero-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .hero-sub {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: rgb(255 255 255 / .76);
+  }
+  .hero-mid {
+    margin-top: 16px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .hero-label {
+    font-size: 12px;
+    color: rgb(255 255 255 / .76);
+  }
+  .hero-price {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    margin-top: 2px;
+  }
+  .hero-price span {
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(255 255 255 / .8);
+    margin-left: 2px;
+  }
+  .pax-toggle {
+    display: inline-flex;
+    background: rgb(255 255 255 / .16);
+    padding: 3px;
+    border-radius: 999px;
+    gap: 2px;
+  }
+  .pax-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: rgb(255 255 255 / .82);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    min-height: 38px;
+    min-width: 54px;
+    padding: 0 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 120ms ease-out, background 120ms ease-out;
+  }
+  .pax-btn.active {
+    background: #FFFFFF;
+    color: #111214;
+  }
+  .pax-btn:active { transform: scale(.96); }
+  .hero-meta {
+    margin-top: 12px;
+    font-size: 12px;
+    color: rgb(255 255 255 / .72);
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    min-width: 0;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    appearance: none;
+    border: 0;
+    background: var(--card);
+    color: var(--quiet);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 120ms ease-out;
+  }
+  .tab.active {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .tab:active { transform: scale(.97); }
+
+  .card {
+    background: var(--card);
+    border-radius: var(--radius-card);
+    padding: 18px;
+  }
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .sec-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .sec-meta {
+    font-size: 12px;
+    color: var(--quiet);
+  }
+
+  .flight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .f-item {
+    background: var(--fill);
+    border-radius: var(--radius-part);
+    overflow: hidden;
+  }
+  .f-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 14px;
+    min-height: 64px;
+    cursor: pointer;
+  }
+  .f-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .f-rank {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--quiet);
+    width: 20px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .f-info { min-width: 0; }
+  .f-city {
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .f-code {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--quiet);
+  }
+  .badge-ok {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--ok);
+  }
+  .badge-card {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--warn);
+  }
+  .badge-bag {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .f-sub {
+    font-size: 12px;
+    color: var(--quiet);
+    margin-top: 2px;
+  }
+  .f-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .f-price-col {
+    text-align: right;
+  }
+  .f-price {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .f-unit {
+    font-size: 11px;
+    color: var(--quiet);
+    margin-top: 1px;
+  }
+  .star-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--faint);
+    min-width: 40px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+  }
+  .star-btn.on { color: #EAB308; }
+  .star-btn:active { transform: scale(.9); }
+  .glyph {
+    width: 18px;
+    height: 18px;
+  }
+  .f-detail {
+    display: none;
+    padding: 0 14px 14px 44px;
+    font-size: 12.5px;
+    color: var(--quiet);
+    line-height: 1.5;
+  }
+  .f-item.open .f-detail { display: block; }
+  .f-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .f-link-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-decoration: none;
+    background: var(--key);
+    color: var(--on-key);
+    font-size: 12.5px;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 10px;
+    transition: transform 120ms ease-out;
+  }
+  .f-link-btn.sub {
+    background: var(--card);
+    color: var(--text);
+  }
+  .f-link-btn:active { transform: scale(.97); }
+
+  .other-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  @media (min-width: 640px) {
+    .other-grid { grid-template-columns: 1fr 1fr 1fr; }
+  }
+  .o-tile {
+    background: var(--fill);
+    border-radius: var(--radius-part);
+    padding: 11px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 120ms ease-out;
+  }
+  .o-tile:active { transform: scale(.97); }
+  .o-city {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .o-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .o-note {
+    font-size: 11px;
+    color: var(--quiet);
+  }
+
+  .fuel-list, .promo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .fuel-row {
+    background: var(--fill);
+    border-radius: var(--radius-part);
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .fuel-title {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .fuel-sub {
+    font-size: 12px;
+    color: var(--quiet);
+    margin-top: 2px;
+  }
+  .fuel-save {
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .fuel-num {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .fuel-step {
+    font-size: 11px;
+    color: var(--quiet);
+    margin-top: 2px;
+  }
+
+  .promo-item {
+    background: var(--fill);
+    border-radius: var(--radius-part);
+    padding: 13px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+    min-height: 60px;
+    transition: transform 120ms ease-out;
+  }
+  .promo-item:active { transform: scale(.98); }
+  .promo-item .glyph { color: var(--faint); flex-shrink: 0; }
+  .promo-name {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .promo-desc {
+    font-size: 12px;
+    color: var(--quiet);
+    margin-top: 3px;
+    line-height: 1.4;
+  }
+
+  .foot {
+    text-align: center;
+    padding: 16px 18px;
+  }
+  .foot-line {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--quiet);
+  }
+  .foot-line strong { color: var(--text); font-weight: 700; }
+  .foot-sub {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--faint);
+  }
+  .note {
+    font-size: 12px;
+    color: var(--quiet);
+    line-height: 1.5;
+    margin: 10px 0 0;
+  }
+  .hidden { display: none !important; }
+  body.pax-1 .only-pax2 { display: none !important; }
+  body.pax-2 .only-pax1 { display: none !important; }
+</style>
+</head>
+<body class="pax-1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="glyph-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></symbol>
+    <symbol id="glyph-arrow-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="glyph-chevron-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <h1 class="hero-title">중국 항공권 최저가</h1>
+        <p class="hero-sub">2027년 1월 · 1박2일~최대 3박4일 · 직항+경유 포함</p>
+      </div>
+      <svg class="hero-plane" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-18 12 12)"><path fill="#FFFFFF" d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></g></svg>
+    </div>
+    <div class="hero-mid">
+      <div>
+        <div class="hero-label only-pax1">현재 1위 (1인) · 연태(YNT) 중국동방항공 1/19~22 · 위탁 23kg</div>
+        <div class="hero-label only-pax2">현재 1위 (2인 추정) · 연태(YNT) 중국동방항공 1/19~22 · 위탁 23kg</div>
+        <div class="hero-price only-pax1">191,300<span>원</span></div>
+        <div class="hero-price only-pax2">382,600<span>원</span></div>
+      </div>
+      <div class="pax-toggle" role="group" aria-label="인원 선택">
+        <button type="button" class="pax-btn active" id="pax1">1인</button>
+        <button type="button" class="pax-btn" id="pax2">2인</button>
+      </div>
+    </div>
+    <div class="hero-meta">최종 조회: 2026-12-31 08:20~09:00 KST · 네이버·트립닷컴·구글 교차 확인</div>
+  </section>
+
+  <nav class="tabs" aria-label="보기 선택">
+    <button type="button" class="tab active" data-tab="top">TOP 5</button>
+    <button type="button" class="tab" data-tab="fuel">1월 유류 인하</button>
+    <button type="button" class="tab" data-tab="other">기타 도시</button>
+    <button type="button" class="tab" data-tab="promo">특가·땡처리</button>
+  </nav>
+
+  <section class="card" id="sec-top">
+    <div class="sec-head">
+      <h2 class="sec-title">1월 최저가 TOP 5 (3박4일 이내)</h2>
+      <span class="sec-meta" id="starSummary">탭해서 상세 보기 · 별표로 찜</span>
+    </div>
+    <div class="flight-list">
+      <div class="f-item open" data-id="YNT">
+        <div class="f-main">
+          <div class="f-left">
+            <div class="f-rank">1</div>
+            <div class="f-info">
+              <div class="f-city">연태 <span class="f-code">YNT</span> <span class="badge-ok">모든 결제</span> <span class="badge-bag">위탁 23kg 포함</span></div>
+              <div class="f-sub">중국동방항공 MU 직항 · 1/19(화)~1/22(금) · 3박4일</div>
+            </div>
+          </div>
+          <div class="f-right">
+            <div class="f-price-col">
+              <div class="f-price only-pax1">191,300원</div>
+              <div class="f-price only-pax2">382,600원</div>
+              <div class="f-unit only-pax1">1인 왕복</div>
+              <div class="f-unit only-pax2">2인 추정</div>
+            </div>
+            <button type="button" class="star-btn" data-star="YNT" aria-label="연태 찜하기"><svg class="glyph" aria-hidden="true"><use href="#glyph-star"></use></svg></button>
+          </div>
+        </div>
+        <div class="f-detail">
+          <div>트립닷컴 최저 191,300원(왕복, 무료 위탁수하물 23kg 포함). 출발 06:50→07:30 / 귀국 08:30→10:55 (직항 1h40/1h25). 네이버 항공권 같은 날짜 199,900원(하나카드)·구글 플라이트 242,800원(진에어)로 검색처별 차이. 12/29 195,800원 → 191,300원.</div>
+          <div class="f-btn-row">
+            <a class="f-link-btn only-pax1" href="https://kr.trip.com/flights/incheon-to-yantai/tickets-icn-ynt?ddate=2027-01-19&rdate=2027-01-22&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (1인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn only-pax2" href="https://kr.trip.com/flights/incheon-to-yantai/tickets-icn-ynt?ddate=2027-01-19&rdate=2027-01-22&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (2인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn sub" href="https://flight.naver.com/flights/international/ICN:airport-YNT:airport-20270119/YNT:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 항공권</a>
+            <a class="f-link-btn sub" href="https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&q=Flights%20from%20ICN%20to%20YNT%20on%202027-01-19%20through%202027-01-22" target="_blank" rel="noopener noreferrer">구글 플라이트</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="f-item" data-id="DLC">
+        <div class="f-main">
+          <div class="f-left">
+            <div class="f-rank">2</div>
+            <div class="f-info">
+              <div class="f-city">다롄 <span class="f-code">DLC</span> <span class="badge-ok">모든 결제</span> <span class="badge-bag">위탁 23kg 포함</span></div>
+              <div class="f-sub">중국남방항공 CZ 직항 · 1/20(수)~1/23(토) · 3박4일</div>
+            </div>
+          </div>
+          <div class="f-right">
+            <div class="f-price-col">
+              <div class="f-price only-pax1">197,600원</div>
+              <div class="f-price only-pax2">395,200원</div>
+              <div class="f-unit only-pax1">1인 왕복</div>
+              <div class="f-unit only-pax2">2인 추정</div>
+            </div>
+            <button type="button" class="star-btn" data-star="DLC" aria-label="다롄 찜하기"><svg class="glyph" aria-hidden="true"><use href="#glyph-star"></use></svg></button>
+          </div>
+        </div>
+        <div class="f-detail">
+          <div>트립닷컴 최저 197,600원(왕복, 위탁수하물 23kg 포함), 출발 22:55→23:25. 네이버 항공권 1/19~1/22는 200,700원(하나카드)·모든 결제수단 258,100원, 구글 플라이트 1/20~23 206,300원. 네이버 추천일정 캐시(1/20~23 188,603원)는 실제 조회 오류로 미확인. 12/29 191,155원 → 197,600원.</div>
+          <div class="f-btn-row">
+            <a class="f-link-btn only-pax1" href="https://kr.trip.com/flights/incheon-to-dalian/tickets-icn-dlc?ddate=2027-01-20&rdate=2027-01-23&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (1인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn only-pax2" href="https://kr.trip.com/flights/incheon-to-dalian/tickets-icn-dlc?ddate=2027-01-20&rdate=2027-01-23&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (2인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn sub" href="https://flight.naver.com/flights/international/ICN:airport-DLC:airport-20270119/DLC:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 (1/19~22)</a>
+            <a class="f-link-btn sub" href="https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&q=Flights%20from%20ICN%20to%20DLC%20on%202027-01-20%20through%202027-01-23" target="_blank" rel="noopener noreferrer">구글 플라이트</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="f-item" data-id="YNJ">
+        <div class="f-main">
+          <div class="f-left">
+            <div class="f-rank">3</div>
+            <div class="f-info">
+              <div class="f-city">연길 <span class="f-code">YNJ</span> <span class="badge-card">KB국민카드가</span> <span class="badge-bag">위탁 15kg 포함</span></div>
+              <div class="f-sub">제주항공 7C 직항 · 1/18(월)~1/21(목) · 3박4일</div>
+            </div>
+          </div>
+          <div class="f-right">
+            <div class="f-price-col">
+              <div class="f-price only-pax1">211,300원</div>
+              <div class="f-price only-pax2">422,600원</div>
+              <div class="f-unit only-pax1">1인 왕복</div>
+              <div class="f-unit only-pax2">2인 추정</div>
+            </div>
+            <button type="button" class="star-btn" data-star="YNJ" aria-label="연길 찜하기"><svg class="glyph" aria-hidden="true"><use href="#glyph-star"></use></svg></button>
+          </div>
+        </div>
+        <div class="f-detail">
+          <div>네이버 항공권 211,300원(KB국민카드)·모든 결제수단 최저 227,160원(중국국제항공 CA 14:20→15:30 / 09:40→13:10 직항). 트립닷컴 219,500원(제주항공, 위탁수하물 15kg 포함). 출발 15:55→17:25 / 귀국 18:30→22:05 (직항 2h30/2h35). 12/29 199,800원 → 211,300원.</div>
+          <div class="f-btn-row">
+            <a class="f-link-btn only-pax1" href="https://flight.naver.com/flights/international/ICN:airport-YNJ:airport-20270118/YNJ:airport-ICN:airport-20270121?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 예약처 (1인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn only-pax2" href="https://flight.naver.com/flights/international/ICN:airport-YNJ:airport-20270118/YNJ:airport-ICN:airport-20270121?adult=2&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 예약처 (2인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn sub" href="https://kr.trip.com/flights/incheon-to-yanji/tickets-icn-ynj?ddate=2027-01-18&rdate=2027-01-21&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="f-item" data-id="TAO">
+        <div class="f-main">
+          <div class="f-left">
+            <div class="f-rank">4</div>
+            <div class="f-info">
+              <div class="f-city">칭다오 <span class="f-code">TAO</span> <span class="badge-card">하나카드가</span> <span class="badge-bag">진에어 위탁 15kg</span></div>
+              <div class="f-sub">진에어 LJ 직항 · 1/30(토)~2/1(월) · 2박3일</div>
+            </div>
+          </div>
+          <div class="f-right">
+            <div class="f-price-col">
+              <div class="f-price only-pax1">262,100원</div>
+              <div class="f-price only-pax2">524,200원</div>
+              <div class="f-unit only-pax1">1인 왕복</div>
+              <div class="f-unit only-pax2">2인 추정</div>
+            </div>
+            <button type="button" class="star-btn" data-star="TAO" aria-label="칭다오 찜하기"><svg class="glyph" aria-hidden="true"><use href="#glyph-star"></use></svg></button>
+          </div>
+        </div>
+        <div class="f-detail">
+          <div>네이버 항공권 262,100원(하나카드)·모든 결제수단 최저 327,600원(중국국제+산동 공동운항). 트립닷컴 268,000원(진에어, 위탁 15kg 포함). 출발 07:20→08:15 / 귀국 09:20→11:50 (직항 1h55/1h30). 12/29 229,300원(현대카드) → 262,100원.</div>
+          <div class="f-btn-row">
+            <a class="f-link-btn only-pax1" href="https://flight.naver.com/flights/international/ICN:airport-TAO:airport-20270130/TAO:airport-ICN:airport-20270201?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 예약처 (1인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn only-pax2" href="https://flight.naver.com/flights/international/ICN:airport-TAO:airport-20270130/TAO:airport-ICN:airport-20270201?adult=2&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 예약처 (2인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn sub" href="https://kr.trip.com/flights/incheon-to-qingdao/tickets-icn-tao?ddate=2027-01-30&rdate=2027-02-01&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="f-item" data-id="WEH">
+        <div class="f-main">
+          <div class="f-left">
+            <div class="f-rank">5</div>
+            <div class="f-info">
+              <div class="f-city">웨이하이 <span class="f-code">WEH</span> <span class="badge-ok">모든 결제</span> <span class="badge-bag">제주항공 위탁 15kg</span></div>
+              <div class="f-sub">제주항공 7C 직항 · 1/4(월)~1/7(목) · 3박4일</div>
+            </div>
+          </div>
+          <div class="f-right">
+            <div class="f-price-col">
+              <div class="f-price only-pax1">280,600원</div>
+              <div class="f-price only-pax2">561,200원</div>
+              <div class="f-unit only-pax1">1인 왕복</div>
+              <div class="f-unit only-pax2">2인 추정</div>
+            </div>
+            <button type="button" class="star-btn" data-star="WEH" aria-label="웨이하이 찜하기"><svg class="glyph" aria-hidden="true"><use href="#glyph-star"></use></svg></button>
+          </div>
+        </div>
+        <div class="f-detail">
+          <div>트립닷컴 280,600원(제주항공, 위탁수하물 15kg 포함), 구글 플라이트 286,600원. 출발 10:30→10:50 (직항 1h20). 다음은 동방항공 316,300원(위탁 23kg). 네이버 항공권은 이 날짜·1/19~22 모두 일시 조회 오류로 미확인. 12/29 255,900원 → 280,600원.</div>
+          <div class="f-btn-row">
+            <a class="f-link-btn only-pax1" href="https://kr.trip.com/flights/incheon-to-weihai/tickets-icn-weh?ddate=2027-01-04&rdate=2027-01-07&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (1인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn only-pax2" href="https://kr.trip.com/flights/incheon-to-weihai/tickets-icn-weh?ddate=2027-01-04&rdate=2027-01-07&triptype=rt&locale=ko-KR" target="_blank" rel="noopener noreferrer">트립닷컴 예약처 (2인) <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+            <a class="f-link-btn sub" href="https://flight.naver.com/flights/international/ICN:airport-WEH:airport-20270104/WEH:airport-ICN:airport-20270107?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer">네이버 항공권</a>
+            <a class="f-link-btn sub" href="https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&q=Flights%20from%20ICN%20to%20WEH%20on%202027-01-04%20through%202027-01-07" target="_blank" rel="noopener noreferrer">구글 플라이트</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="note">경유 포함 조회에서도 TOP 5는 전부 직항이 최저였어요. 확인처: 네이버 항공권·트립닷컴·구글 플라이트 (스카이스캐너는 보안문자로 차단, 카약·마이리얼트립은 미확인). 12/29 대비 전 도시 6천~3만 원 상승.</p>
+  </section>
+
+  <section class="card hidden" id="sec-fuel">
+    <div class="sec-head">
+      <h2 class="sec-title">2027년 1월 유류할증료 인하</h2>
+      <span class="sec-meta">발권일 1/1~1/31 적용</span>
+    </div>
+    <div class="fuel-list">
+      <div class="fuel-row">
+        <div><div class="fuel-title">대한항공 · 중국 단거리 (~499mi)</div><div class="fuel-sub">청도·다롄·연태·심양·연길·창춘</div></div>
+        <div class="fuel-save"><div class="fuel-num only-pax1">-32,400원</div><div class="fuel-num only-pax2">-64,800원</div><div class="fuel-step">편도 50,800 → 34,600원</div></div>
+      </div>
+      <div class="fuel-row">
+        <div><div class="fuel-title">대한항공 · 중국 중거리 (500~999mi)</div><div class="fuel-sub">상하이·베이징·톈진·창사·하얼빈</div></div>
+        <div class="fuel-save"><div class="fuel-num only-pax1">-45,800원</div><div class="fuel-num only-pax2">-91,600원</div><div class="fuel-step">편도 69,500 → 46,600원</div></div>
+      </div>
+      <div class="fuel-row">
+        <div><div class="fuel-title">대한항공 · 중국 장거리 (1000~1499mi)</div><div class="fuel-sub">광저우·시안·선전·샤먼·충칭·청두</div></div>
+        <div class="fuel-save"><div class="fuel-num only-pax1">-64,400원</div><div class="fuel-num only-pax2">-128,800원</div><div class="fuel-step">편도 97,500 → 65,300원</div></div>
+      </div>
+      <div class="fuel-row">
+        <div><div class="fuel-title">동방항공 (MU) · ~499mi / 500~999mi</div><div class="fuel-sub">편도 달러 기준 인하</div></div>
+        <div class="fuel-save"><div class="fuel-num">달러 인하</div><div class="fuel-step">US$28→19 / US$38→26</div></div>
+      </div>
+      <div class="fuel-row">
+        <div><div class="fuel-title">제주 · 이스타 · 에어부산</div><div class="fuel-sub">단거리 편도 달러 기준</div></div>
+        <div class="fuel-save"><div class="fuel-num">달러 인하</div><div class="fuel-step">US$40 → US$27</div></div>
+      </div>
+      <div class="fuel-row">
+        <div><div class="fuel-title">진에어 / 트리니티항공</div><div class="fuel-sub">단거리 편도 기준</div></div>
+        <div class="fuel-save"><div class="fuel-num">인하 확정</div><div class="fuel-step">진에어 $34→23 · 트리니티 40,100→26,700원</div></div>
+      </div>
+    </div>
+    <p class="note">대한항공(아시아나 통합) 25단계 → 17단계(평균 33.1%↓). 1월 1일부터 발권분에 적용되며, 실제 예약처 반영 시점은 항공사·발권처마다 다를 수 있어요.</p>
+  </section>
+
+  <section class="card hidden" id="sec-other">
+    <div class="sec-head">
+      <h2 class="sec-title">그 외 중국 도시 최저 참고</h2>
+      <span class="sec-meta">구글 플라이트 1/19~22 실조회 · 경유 포함</span>
+    </div>
+    <div class="other-grid">
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-TNA:airport-20270119/TNA:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">지난</div><div class="o-price only-pax1">282,200원</div><div class="o-price only-pax2">564,400원</div><div class="o-note">트리니티항공 직항 13:05→14:15 · ↗</div></a>
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-SHE:airport-20270119/SHE:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">심양</div><div class="o-price only-pax1">282,200원</div><div class="o-price only-pax2">564,400원</div><div class="o-note">트리니티항공 직항 09:30→10:30 · ↗</div></a>
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-PVG:airport-20270119/PVG:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">상하이</div><div class="o-price only-pax1">289,258원</div><div class="o-price only-pax2">578,516원</div><div class="o-note">동방항공 경유 1회(칭다오 13h55) · 직항 최저 스프링 360,111 · ↗</div></a>
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-NGB:airport-20270119/NGB:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">닝보</div><div class="o-price only-pax1">338,300원</div><div class="o-price only-pax2">676,600원</div><div class="o-note">중국남방항공 경유 1회(다롄 7h55) · ↗</div></a>
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-HGH:airport-20270119/HGH:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">항저우</div><div class="o-price only-pax1">338,300원</div><div class="o-price only-pax2">676,600원</div><div class="o-note">중국남방항공 경유 1회(선양 1h40) · 직항 대한항공 541,000 · ↗</div></a>
+      <a class="o-tile" href="https://flight.naver.com/flights/international/ICN:airport-YTY:airport-20270119/YTY:airport-ICN:airport-20270122?adult=1&isDirect=false&fareType=Y" target="_blank" rel="noopener noreferrer"><div class="o-city">양저우</div><div class="o-price only-pax1">410,603원</div><div class="o-price only-pax2">821,206원</div><div class="o-note">경유 최저(직항 없음) · 산둥항공 462,800 · ↗</div></a>
+    </div>
+    <p class="note">모두 2026-12-31 구글 플라이트 실조회(1/19~22, 1인 왕복 총액, 경유 포함 최저). 닝보·항저우·양저우는 직항이 없어 경유가 최저이고, 상하이는 장시간 경유(칭다오 13시간 55분)가 최저예요.</p>
+  </section>
+
+  <section class="card hidden" id="sec-promo">
+    <div class="sec-head">
+      <h2 class="sec-title">살아 있는 특가 · 땡처리</h2>
+      <span class="sec-meta">2026-12-29 확인</span>
+    </div>
+    <div class="promo-list">
+      <a class="promo-item" href="https://kr.trip.com/sale/w/min2ostcf7emnqum/gochina.html?locale=ko-KR&transparentBar=1&wkp=1" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="promo-name">트립닷컴 GO 차이나</div>
+          <div class="promo-desc">매주 화·목 11시 앱 전용 선착순 · 중국 본토 항공 50%(최대 10만) / 10%(최대 2만)</div>
+        </div>
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-right"></use></svg>
+      </a>
+      <a class="promo-item" href="https://kr.trip.com/sale/w/tohcpwz8pbucm15l/26winterbrandingtw.html?locale=ko-KR&transparentBar=1&wkp=1" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="promo-name">트립닷컴 × 트리니티항공 얼리버드</div>
+          <div class="promo-desc">~1/3 진행 · 매일 11시 10%(최대 2.5만) / 8%(최대 2만) · 이벤트운임 위탁 없음</div>
+        </div>
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-right"></use></svg>
+      </a>
+      <a class="promo-item" href="https://www.ttang.com/" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="promo-name">땡처리닷컴 자유여행 · 에어텔</div>
+          <div class="promo-desc">연태 3일 23.9만~ · 청도 29.9만~ · 대련 37.9만~ · 상해 54.99만~</div>
+        </div>
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-right"></use></svg>
+      </a>
+      <a class="promo-item" href="https://flight.naver.com/" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="promo-name">네이버 항공권 직접 확인</div>
+          <div class="promo-desc">날짜별 가격 그래프 · 경유 포함 · 카드 혜택 제외 '모든 결제수단' 추천</div>
+        </div>
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-right"></use></svg>
+      </a>
+    </div>
+    <p class="note">트립닷컴 '요즘은 다 트립이야' 겨울 시크릿 찬스(매일 11시 국제선 50% 최대 10만)도 ~1/24까지 열려 있어요.</p>
+  </section>
+
+  <footer class="card foot">
+    <p class="foot-line"><strong>최종 조회: 2026-12-31 08:20~09:00 KST</strong> · 네이버/트립닷컴/구글 교차 확인 (가격은 실시간 변동될 수 있으며, 주기적으로 업데이트됩니다.)</p>
+    <p class="foot-sub">매일 오전 9시 30분경 하루 1회 업데이트됩니다. 무료로 운영하고 있어 조회 한도 때문에 여러 번 업데이트하지 못하는 점 양해 부탁드려요.</p>
+    <p class="foot-sub">별표로 찜한 도시는 이 브라우저에만 저장됩니다.</p>
+  </footer>
+</div>
+
+<script>
+(function() {
+  const STAR_PREFIX = 'cf_star_';
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function lsDel(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function ssGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function ssSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+  let pax = Number(ssGet('cf_pax') || 1);
+  if (pax !== 2) pax = 1;
+
+  function applyPax() {
+    document.body.classList.toggle('pax-1', pax === 1);
+    document.body.classList.toggle('pax-2', pax === 2);
+    document.getElementById('pax1').classList.toggle('active', pax === 1);
+    document.getElementById('pax2').classList.toggle('active', pax === 2);
+  }
+
+  function refreshStars() {
+    let count = 0;
+    document.querySelectorAll('.star-btn').forEach(btn => {
+      const id = btn.getAttribute('data-star');
+      const on = lsGet(STAR_PREFIX + id) === '1';
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) count++;
+    });
+    document.getElementById('starSummary').textContent = count > 0 ? '찜 ' + count + '곳 · 탭해서 상세 보기' : '탭해서 상세 보기 · 별표로 찜';
+  }
+
+  document.querySelectorAll('.f-item').forEach(item => {
+    const main = item.querySelector('.f-main');
+    main.setAttribute('role', 'button');
+    main.setAttribute('tabindex', '0');
+    main.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+    const toggle = () => {
+      item.classList.toggle('open');
+      main.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+    };
+    main.addEventListener('click', toggle);
+    main.addEventListener('keydown', e => {
+      if (e.target !== main) return;
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+    });
+  });
+
+  document.querySelectorAll('.star-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const id = btn.getAttribute('data-star');
+      if (lsGet(STAR_PREFIX + id) === '1') {
+        lsDel(STAR_PREFIX + id);
+      } else {
+        lsSet(STAR_PREFIX + id, '1');
+      }
+      refreshStars();
+    });
+  });
+
+  document.getElementById('pax1').addEventListener('click', () => {
+    pax = 1;
+    ssSet('cf_pax', '1');
+    applyPax();
+  });
+  document.getElementById('pax2').addEventListener('click', () => {
+    pax = 2;
+    ssSet('cf_pax', '2');
+    applyPax();
+  });
+
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const t = btn.getAttribute('data-tab');
+      document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b === btn));
+      ['top', 'fuel', 'other', 'promo'].forEach(k => {
+        document.getElementById('sec-' + k).classList.toggle('hidden', k !== t);
+      });
+    });
+  });
+
+  applyPax();
+  refreshStars();
+
+  // PWA: network-first service worker (https 또는 localhost 에서만 동작)
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+})();
+</script>
+</body>
+</html>
